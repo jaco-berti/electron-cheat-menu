@@ -1,0 +1,11 @@
+<section>
+    <div class="container">
+        @if (isInjected()) {
+            <p>Loading</p>
+            <hr class="loading">
+        } @else {
+            <h3>Inject into device</h3>
+            <button (click)="onInject()">Inject</button>
+        }
+    </div>
+</section>

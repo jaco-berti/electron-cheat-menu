@@ -1,0 +1,33 @@
+section {
+    display: flex;
+    overflow: hidden;
+}
+
+.sidebar {
+    width: 20%;
+    border-top-left-radius: 6px;
+    background-color: rgba(0, 0, 0, 0.8);
+}
+
+.view {
+    border-top-right-radius: 6px;
+    background-color: rgba(0, 0, 0, 0.98);
+    flex: 1;
+    overflow-y: auto;
+    overflow-x: hidden;
+    height: 100%;
+    padding: 20px;
+}
+
+.view::-webkit-scrollbar {
+    width: 5px;
+}
+
+.view::-webkit-scrollbar-track {
+    border-radius: 10px;
+}
+
+.view::-webkit-scrollbar-thumb {
+    background-color: rgba(255, 255, 255, 0.2);
+    border-radius: 5px;
+}

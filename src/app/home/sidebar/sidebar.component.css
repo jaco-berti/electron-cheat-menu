@@ -1,0 +1,12 @@
+section {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-around;
+}
+
+span {
+    app-region: no-drag;
+    color: white;
+    font-size: 18px;
+}

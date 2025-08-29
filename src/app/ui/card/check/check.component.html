@@ -1,0 +1,5 @@
+<div>
+    <p class="cardOptionText">{{ text() }}</p>
+    <input class="check" type="checkbox" [id]="'checkbox' + id()" (click)="onChecked()">
+    <label [htmlFor]="'checkbox' + id()" class="toggleSwitch"></label>
+</div>

@@ -1,0 +1,14 @@
+div {
+    display: flex;
+    justify-content: space-between;
+    font-size: 12px;
+}
+
+button {
+    border-radius: 2px;
+    border: none;
+    background-color: #1B1B1B;
+    color: white;
+    font-size: 12px;
+    min-width: 50px;
+}

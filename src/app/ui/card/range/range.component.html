@@ -1,0 +1,7 @@
+<div>
+    <div class="data">
+        <p>{{ text() }}</p>
+        <p>{{ value }}</p>
+    </div>
+    <input (mouseup)="onChange()" type="range" class="slider" [id]="'range' + id()" [min]="min()" [max]="max()" [(ngModel)]="value" />
+</div>

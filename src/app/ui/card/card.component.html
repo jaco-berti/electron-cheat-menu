@@ -1,0 +1,22 @@
+<div class="card">
+    <div class="title">
+        <p>{{ title() }}</p>
+        <input class="check" type="checkbox" [id]="'checkbox' + title()">
+        <label [htmlFor]="'checkbox' + title()" class="toggleSwitch"></label>
+    </div>
+
+    <div class="content">
+        @for (option of options(); track $index) {
+            @if (option.optionType === 'Check') {
+                <app-check [id]="option.option.id" [text]="option.option.text" (isChecked)="onChangeOption($event)" />
+            }
+            @if (option.optionType === 'Range') {
+                <app-range [id]="option.option.id" [text]="option.option.text" [min]="getMinRange(option)"
+                    [max]="getMaxRange(option)" />
+            }
+            @if (option.optionType === 'Hotkey') {
+                <app-hotkey [id]="option.option.id" [text]="option.option.text" [hotkey]="getHotkey(option)" />
+            }
+        }
+    </div>
+</div>

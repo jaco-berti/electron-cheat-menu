@@ -1,0 +1,5 @@
+<div class="row">
+    @for (card of cards(); track $index) {
+        <app-card class="col-6" [title]="card.title" [options]="card.options"/>
+    }
+</div>

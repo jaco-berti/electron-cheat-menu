@@ -1,0 +1,78 @@
+.card {
+    app-region: no-drag;
+    color: white;
+    background-color: transparent;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 6px; 
+    font-size: 14px;
+    width: 180px;
+    min-height: 220px;
+}
+
+.title>p {
+    font-weight: 600;
+    text-shadow: #FFF 0px 0px 5px, #FFF 0px 0px 10px
+}
+
+.title {
+    display: flex;
+    justify-content: space-between;
+    app-region: no-drag;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+    padding: 10px;
+}
+
+.content {
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    row-gap: 5px;
+}
+
+.check {
+    display: none;
+}
+
+.toggleSwitch {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    width: 35px;
+    height: 20px;
+    border-radius: 12px;
+    cursor: pointer;
+    transition-duration: .2s;
+    background-color: rgba(255, 255, 255, 0.1);
+}
+
+.toggleSwitch::after {
+    content: "";
+    position: absolute;
+    height: 12px;
+    /* ridotto da 10px */
+    width: 12px;
+    /* ridotto da 10px */
+    left: 4px;
+    /* ridotto da 5px */
+    background-color: transparent;
+    border-radius: 50%;
+    transition-duration: .2s;
+    box-shadow: 3px 1px 5px rgba(8, 8, 8, 0.26);
+    /* proporzionato */
+    border: 3px solid white;
+    /* ridotto da 5px */
+}
+
+/* quando checked */
+.check:checked+.toggleSwitch::after {
+    transform: translateX(100%);
+    transition-duration: .2s;
+    background-color: black;
+    border-color: black;
+}
+
+.check:checked+.toggleSwitch {
+    background-color: white;
+    transition-duration: .2s;
+}
